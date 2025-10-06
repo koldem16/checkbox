@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.inp__checkbox{
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    background-color: red;
+    border-radius: 20px;
+}
+
+#agreement:checked + .inp__checkbox{
+    background-color: green;
+}
+
+.inp__check{
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+}
+
+#approve:checked + .inp__check{
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
+    background-color: blue;
+}
+
+.toggle__inp {
+    position: relative;
+    display: inline-block;
+    width: 100px;
+    height: 65px;
+    background-color: #dddddd;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.toggle__circle{
+    transition: .3s;
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    display: inline-block;
+    height: 55px;
+    width: 55px;
+    background-color: #fff;
+    border-radius: 50%;
+    box-shadow: 0px 5px 10px 2px rgb(34, 60, 80, 0.2);
+}
+
+#toggle:checked + .toggle__inp {
+    background-color: #6edc5f;
+}
+#toggle:checked + .toggle__inp > .toggle__circle{
+    left: 40px;
+}
+#toggle:disabled + .toggle__inp{
+    background-color: red;
+}
+
